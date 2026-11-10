@@ -34,3 +34,4 @@ Overview of the PSXCTMOS analog IC design project.
 - 2026-11-09 log entry 8
 - 2026-11-09 log entry 9
 - 2026-11-10 log entry 1
+- 2026-11-10 log entry 2
