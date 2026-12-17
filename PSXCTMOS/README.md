@@ -13,3 +13,7 @@ Overview of the PSXCTMOS analog IC design project.
 ## Simulation Setup
 
 - Testbench and analysis notes to be added here.
+
+## References
+
+- Add datasheets, papers, and tool references here.
